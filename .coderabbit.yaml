@@ -234,9 +234,7 @@ knowledge_base:
     enabled: true
     filePatterns:
       - 'CLAUDE.md'
-      - 'AGENTS.md'
       - '**/CLAUDE.md'
-      - '**/AGENTS.md'
       - '.editorconfig'
   jira:
     usage: disabled
